@@ -13,6 +13,7 @@ permalink: /research
 
 ### Publications & Preprints
 -----------------------
+⁕ [📎](https://arxiv.org/abs/2608.05119) with Florian Johne, Alexandrov Theorem for constant weighted mean curvature surfaces, 2026, **arxiv preprint**.
 
 ⁕ [📎](https://arxiv.org/abs/2412.03997) with [Shrey Aryan](https://shrey183.github.io/), Free energy minimizers with radial densities: classification and quantitative stability, 2024, **arxiv preprint**.
 
