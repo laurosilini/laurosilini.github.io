@@ -28,7 +28,7 @@ permalink: /research
 
 ⁕ [📒](https://ems.press/journals/owr/articles/14298161) Guillaume Carlier, Maria Colombo, Virginie Ehrlacher, Daniel Matthes, Applications of Optimal Transportation. **Oberwolfach Rep.** 21 (2024), no. 1, pp. 309–388.
 
-### Given Talks
+### Selected Talks
 -----------------------
 
 - Sept 2026 [FBP26 International conference Free Boundary Problems](https://fbp2026.de/), Humboldt-Universität zu Berlin, Berlin.
