@@ -8,6 +8,7 @@ permalink: /teaching
 
 ### ISTA
 
+- Fall 2026: [Isoperimetric Problems and Related Topics](https://athena.ista.ac.at/node/60228), Lecturer.
 - Fall 2025: [Linear Algebra for quantitative Life Scientists](https://athena.ista.ac.at/node/51079), Lecturer.
 
 ### ETH Zürich
