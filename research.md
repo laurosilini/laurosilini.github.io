@@ -31,6 +31,7 @@ permalink: /research
 ### Selected Talks
 -----------------------
 
+- Dec 2026 [LOGOS Seminar](https://ef-geometry-seminar.univie.ac.at/), University of Vienna, Austria.
 - Nov 2026 [Nonlinear PDEs in Salzburg](https://sites.google.com/view/pdesinsalzburg2026/homepage), Universität Salzburg, Austria.
 - Sept 2026 [FBP26 International conference Free Boundary Problems](https://fbp2026.de/), Humboldt-Universität zu Berlin, Germany.
 - Nov 2025 [ESI Thematic Programme: Free boundary Problems, Workshop 2: Geometric variational problems](https://www.esi.ac.at/events/e555/), (ESI) Erwin Schrödinger Institute, Austria.
