@@ -15,8 +15,7 @@ permalink: /research
 -----------------------
 ⁕ [📎](https://arxiv.org/abs/2608.05119) with Florian Johne, Alexandrov Theorem for constant weighted mean curvature surfaces, 2026, **arxiv preprint**.
 
-⁕ [📄](https://www.sciencedirect.com/science/article/pii/S0022123626004581?via%3Dihub)[📎](https://arxiv.org/abs/2412.03997) with [Shrey Aryan](https://shrey183.github.io/), Free energy minimizers with radial densities: classification and quantitative stability, 2024, **Journal of Functional Analysis**, Volume 292, Issue 6,
-2027.
+⁕ [📄](https://www.sciencedirect.com/science/article/pii/S0022123626004581?via%3Dihub)[📎](https://arxiv.org/abs/2412.03997) with [Shrey Aryan](https://shrey183.github.io/), Free energy minimizers with radial densities: classification and quantitative stability, 2024, **Journal of Functional Analysis**, 2026, p. 111794.
 
 ⁕ [📄](https://www.degruyter.com/document/doi/10.1515/acv-2023-0062/html)[📎](https://arxiv.org/abs/2304.02412) Quantitative C<sup>1</sup>-stability of spheres in rank one symmetric spaces of non-compact type. **Advances in Calculus of Variations**, 2024, no 0.
 
